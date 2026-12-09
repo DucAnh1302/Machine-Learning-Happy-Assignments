@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE & local agent hooks
+.vscode/
+.github/modernize/
+Lab*/.github/
+
+# Saved model artifacts
+*.pkl
+*.joblib
+
+# Course PDF handouts (kept locally)
+**/docs/*.pdf
